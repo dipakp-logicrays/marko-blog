@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "marko-mcp": {
+            "command": "\/var\/www\/html\/marko-blog\/vendor\/bin\/marko",
+            "args": [
+                "mcp:serve"
+            ],
+            "env": []
+        }
+    }
+}

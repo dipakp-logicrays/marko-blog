@@ -1,0 +1,15 @@
+{
+    "extraKnownMarketplaces": {
+        "marko": {
+            "source": {
+                "source": "github",
+                "repo": "marko-php/marko"
+            }
+        }
+    },
+    "enabledPlugins": {
+        "marko-skills@marko": true,
+        "marko-lsp@marko": true,
+        "marko-mcp@marko": true
+    }
+}
