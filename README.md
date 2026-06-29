@@ -21,9 +21,10 @@ cd my-app
 ## Getting Started
 
 1. Copy `.env.example` to `.env`
-2. Install dev tools: `composer install`
-3. Start the dev server: `marko up`
-4. Visit http://localhost:8000
+2. Generate secrets: set `APP_KEY` (`echo "base64:$(openssl rand -base64 32)"`) and `ENCRYPTION_KEY` (`openssl rand -hex 16`)
+3. Install dev tools: `composer install`
+4. Start the dev server: `marko up`
+5. Visit http://localhost:8000
 
 The skeleton ships a working Pest test harness out of the box. `tests/Pest.php` binds `Marko\Testing\TestCase` as the base, which registers PSR-4 autoloaders for `app/*` and `modules/*` automatically. Run tests with:
 
